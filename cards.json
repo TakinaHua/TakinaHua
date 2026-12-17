@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "atlas",
+    "title": "Atlas",
+    "description": "Trip planner with itinerary, maps, and recommendations.",
+    "icon": "assets/icons/map.png",
+    "fallback": "🗺️"
+  },
+  {
+    "slug": "fire-and-ice",
+    "title": "Fire-and-Ice",
+    "description": "A strategy game inspired by “Fire and Ice”.",
+    "icon": "assets/icons/fire.png",
+    "fallback": "🔥"
+  },
+  {
+    "slug": "lol-ping-mac",
+    "title": "lol-ping-mac",
+    "description": "A lightweight macOS menu bar ping wheel.",
+    "icon": "assets/icons/wifi.png",
+    "fallback": "📶"
+  },
+  {
+    "slug": "pixel-garden",
+    "title": "Pixel Garden",
+    "description": "Personal portfolio and notes, built with a modern web stack.",
+    "icon": "assets/icons/leaf.png",
+    "fallback": "🌿"
+  }
+]

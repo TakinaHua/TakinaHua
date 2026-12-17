@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="72" viewBox="0 0 480 72">
+  <rect x="0.5" y="0.5" width="479" height="71" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <image x="18" y="16" width="40" height="40" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABc0lEQVR4nO2aO44CMQyGA+IGnGE7joWmpEOcYUVHOeJYdJyBM0CVxiiyk/ixK/9fCYkT2R/kMVMKAAAAALKysQp8fVzemvHOh1+TuW4tgv4n1LKqXXEOLSNgwGwA78pTZk2AAb0doivO0WsEDJA2/OuVp0hNgAFcg9HKr+trpFuTZdkP9eNMgAGtL3orTyv+vN1V9+4/p+O7FH0TYAD9YLTy2hVvoW1CegN29INaUS7D3pWv1PHW0mdCa1VKb0CzetxvjVtfvW6EuHlypsIArgHNMJdR6zOD1ATpfxQMkDasGY6qPIUzQbo6wYDZANH3BLgTnGQ4e9GVp4yakN6Ar7OAFOmZgbaXYhWXkt6A6VVgdi/uHZcCA7QCje7Fo+JWYIB2wNkzg9YeXwoM8Bqod+do9U4QBQZYDzB7ZrA2Ib0BSED0BKJBAqInEM3wfYCU3nsD2s+a9Aa47QSlz/W9nzrDAO8BqwktvN83SG8AAACAzHwAl5G8yyaaaZUAAAAASUVORK5CYII=" style="image-rendering:pixelated"/>
+  <text x="72" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#4493f8">lol-ping-mac</text>
+  <text x="72" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">A lightweight macOS menu bar ping wheel.</text>
+  <g transform="translate(450,14)" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2H3.5A1.5 1.5 0 0 0 2 3.5v9A1.5 1.5 0 0 0 3.5 14h9a1.5 1.5 0 0 0 1.5-1.5V9"/><path d="M10 2h4v4M14 2 7.5 8.5"/></g>
+</svg>
